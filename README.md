@@ -37,9 +37,15 @@ All three can be changed.
 
 ## Privacy
 
-The app has to listen to the keyboard to notice your hotkeys. It saves what you type only while you are recording, and only if you then save the recording as a macro. It has no network code and sends nothing anywhere.
+On first start the app asks you to accept its [privacy policy](PRIVACY.md). Until you do, it does not listen to the keyboard or save anything.
 
-Settings and presets are plain text files in `%APPDATA%\KeyMacro`. Don't type passwords while recording.
+In short: the app has to see every key you press to notice your hotkeys, but it keeps no log. What you type is saved only if you record it and save the recording as a macro. Saved files stay on your computer, unencrypted, in `%APPDATA%\KeyMacro`. The app has no network code and sends nothing anywhere. Don't type passwords while recording.
+
+## Terms
+
+By downloading or using the app, you agree to these terms.
+
+You may download and use the app free of charge. It is provided as is, without any warranty, and you use it at your own risk. This is not open-source software: no permission is given to modify or redistribute it. Link to this page instead of sharing the file.
 
 ---
 
@@ -82,6 +88,12 @@ Sve tri se mogu promijeniti.
 
 ### Privatnost
 
-Program mora pratiti tastaturu da bi prepoznao tvoje tipke. Ono što kucaš čuva samo ako snimaš i snimak zatim sačuvaš kao makro. Nema mrežnog koda i ništa nikome ne šalje.
+Pri prvom pokretanju program traži da prihvatiš [politiku privatnosti](PRIVACY.md#politika-privatnosti-za-key-macro). Dok je ne prihvatiš, ne prati tastaturu i ništa ne čuva.
 
-Podešavanja i preseti su obični tekstualni fajlovi u `%APPDATA%\KeyMacro`. Ne unosi lozinke dok snimanje traje.
+Ukratko: program mora vidjeti svaku tipku koju pritisneš da bi prepoznao tvoje tipke za makroe, ali ne vodi evidenciju. Ono što kucaš čuva se samo ako to snimiš i snimak sačuvaš kao makro. Sačuvani fajlovi ostaju na tvom računaru, nešifrovani, u `%APPDATA%\KeyMacro`. Program nema mrežnog koda i ništa nikome ne šalje. Ne unosi lozinke dok snimanje traje.
+
+### Uslovi
+
+Preuzimanjem ili korištenjem programa prihvataš ove uslove.
+
+Program možeš besplatno preuzeti i koristiti. Daje se takav kakav jeste, bez ikakve garancije, i koristiš ga na vlastitu odgovornost. Ovo nije program otvorenog koda: nije dozvoljeno mijenjati ga ni dalje dijeliti. Umjesto fajla podijeli link na ovu stranicu.

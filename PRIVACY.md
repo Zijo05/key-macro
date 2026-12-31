@@ -2,7 +2,7 @@
 
 # Key Macro privacy policy
 
-Version 1, 31 December 2026. Applies to the Key Macro app for Windows published by Zijo05 on GitHub.
+Version 2, 31 December 2026. Applies to the Key Macro app for Windows published by Zijo05 on GitHub.
 
 ## Summary
 
@@ -16,7 +16,7 @@ Version 1, 31 December 2026. Applies to the Key Macro app for Windows published 
 - Each key is compared with your hotkeys and then forgotten. The app only remembers, in memory, which keys are being held down at that moment.
 - Mouse: clicks and scrolling are seen only while you are recording with the mouse option on. Pointer movement also reaches the app during that time, but it is ignored. The auto clicker and the Pick spot button read the position of the pointer.
 - Windows under the pointer: while auto clicking or recording the mouse, the app checks whether the window under the pointer is its own. It does not read or save the names or contents of other windows.
-- The language of Windows is read once to choose the first language of the app.
+- The language and the light or dark mode of Windows are read when the app starts, to choose its first language and theme.
 
 The app does not take screenshots and does not use the clipboard, microphone, camera or location.
 
@@ -31,7 +31,7 @@ The app does not take screenshots and does not use the clipboard, microphone, ca
 
 Everything is in the folder %APPDATA%\KeyMacro:
 
-- settings.xml: your hotkeys, language, recording options, active preset, and which version of this policy you accepted.
+- settings.xml: your hotkeys, language, theme, recording options, active preset, and which version of this policy you accepted.
 - presets: one file per preset with your macros, saved recordings and auto clicker settings, including a fixed click position if you chose one.
 - settings.xml.bad: a copy of the settings file, made only if it could not be read.
 
@@ -70,7 +70,7 @@ If this policy changes, a new version of the app will ask you to accept it again
 
 # Politika privatnosti za Key Macro
 
-Verzija 1, 31. decembar 2026. Odnosi se na program Key Macro za Windows koji na GitHubu objavljuje Zijo05.
+Verzija 2, 31. decembar 2026. Odnosi se na program Key Macro za Windows koji na GitHubu objavljuje Zijo05.
 
 ## Ukratko
 
@@ -84,7 +84,7 @@ Verzija 1, 31. decembar 2026. Odnosi se na program Key Macro za Windows koji na 
 - Svaka tipka se uporedi s tvojim tipkama za makroe i zatim zaboravi. Program samo u memoriji pamti koje se tipke u tom trenutku drže.
 - Miš: klikovi i scroll se vide samo dok snimaš s uključenom opcijom za miš. Tada do programa dolazi i kretanje pokazivača, ali ga on zanemaruje. Auto clicker i dugme Odaberi mjesto čitaju poziciju pokazivača.
 - Prozor ispod pokazivača: tokom automatskog klikanja ili snimanja miša program provjerava da li je prozor ispod pokazivača njegov. Ne čita i ne čuva imena ni sadržaj drugih prozora.
-- Jezik Windowsa se pročita da bi se odabrao početni jezik programa.
+- Jezik i svijetli ili tamni način rada Windowsa čitaju se pri pokretanju, da bi se odabrali početni jezik i tema programa.
 
 Program ne pravi snimke ekrana i ne koristi clipboard, mikrofon, kameru ni lokaciju.
 
@@ -99,7 +99,7 @@ Program ne pravi snimke ekrana i ne koristi clipboard, mikrofon, kameru ni lokac
 
 Sve je u folderu %APPDATA%\KeyMacro:
 
-- settings.xml: tvoje tipke, jezik, opcije snimanja, aktivni preset i verzija ove politike koju si prihvatio.
+- settings.xml: tvoje tipke, jezik, tema, opcije snimanja, aktivni preset i verzija ove politike koju si prihvatio.
 - presets: po jedan fajl za svaki preset, s tvojim makroima, sačuvanim snimcima i podešavanjima auto clickera, uključujući stalno mjesto klika ako si ga odabrao.
 - settings.xml.bad: kopija fajla s podešavanjima, nastaje samo ako se on nije mogao pročitati.
 

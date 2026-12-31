@@ -15,7 +15,7 @@ Keyboard macros, an auto clicker and a macro recorder for Windows, in one small 
 
 1. Download `KeyMacro.exe` and run it. There is nothing to install.
 2. The app starts with one example macro: pressing **F** sends it 4 times.
-3. Choose the language at the bottom left.
+3. Choose the language and the light or dark theme at the bottom left.
 
 Made for Windows 10 and 11.
 
@@ -66,7 +66,7 @@ Makroi za tastaturu, auto clicker i snimanje makroa za Windows, u jednom malom p
 
 1. Preuzmi `KeyMacro.exe` i pokreni ga. Ništa se ne instalira.
 2. Program počinje s jednim primjerom: tipka **F** se pošalje 4 puta.
-3. Jezik se bira dolje lijevo.
+3. Jezik i svijetla ili tamna tema biraju se dolje lijevo.
 
 Napravljeno za Windows 10 i 11.
 
